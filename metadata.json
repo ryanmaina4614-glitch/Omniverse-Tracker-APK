@@ -1,0 +1,6 @@
+{
+  "name": "Omniverse Tracker",
+  "description": "Track web novel chapter drops and anime releases in real-time with automatic countdowns and Gemini content assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
